@@ -35,30 +35,30 @@ export default function Testimonials() {
     }, [testimonials.length])
 
   return (
-    <div className="flex flex-col  px-40 pr-60 py-20 bg-[#FFF8F4] font-[family-name:var(--font-inter)]">
+    <div className="flex flex-col px-6 sm:px-20 md:px-40 md:pr-60 py-10 md:py-20 bg-[#FFF8F4] font-[family-name:var(--font-inter)]">
         <div className='flex justify-end'>
-            <div className='border-b-1 border-b-[#333333] p-2 pb-7 mb-10 flex justify-end w-[70%]'>
-                <p className='text-sm text-[#333333] font-[family-name:var(--font-inter)] bg-[#FF6B6B33] p-2 w-fit rounded-xl'>Testimonials</p>
+            <div className='border-b-1 border-b-[#333333] p-2 pb-7 mb-6 md:mb-10 flex justify-end w-full md:w-[70%]'>
+                <p className='text-xs sm:text-sm text-[#333333] font-[family-name:var(--font-inter)] bg-[#FF6B6B33] p-2 w-fit rounded-xl'>Testimonials</p>
             </div>
         </div>
 
-        <div className=''>
-            <Image src="/images/OpenQuote.png" alt="Open Quote" width={40} height={40} />
+        <div className='mb-4'>
+            <Image src="/images/OpenQuote.png" alt="Open Quote" width={30} height={30} className='md:w-[40px] md:h-[40px]' />
         </div>
-        <div className='border-1 border-[#FF6B6B] p-12 relative'>
-            <div className='flex items-center justify-between gap-8'>
-                <div className='flex-1'>
-                    <p className='text-2xl text-[#333333] leading-relaxed mb-8'>
+        <div className='border-1 border-[#FF6B6B] p-6 md:p-12 relative'>
+            <div className='flex flex-col md:flex-row items-center justify-between gap-6 md:gap-8'>
+                <div className='flex-1 order-2 md:order-1'>
+                    <p className='text-lg sm:text-xl md:text-2xl text-[#333333] leading-relaxed mb-6 md:mb-8'>
                         {testimonials[currentIndex].feedback}
                     </p>
 
                     <div>
-                        <p className='text-[#DC2828] font-semibold text-lg'>{testimonials[currentIndex].name}</p>
-                        <p className='text-[#333333]'>{testimonials[currentIndex].role}</p>
+                        <p className='text-[#DC2828] font-semibold text-base md:text-lg'>{testimonials[currentIndex].name}</p>
+                        <p className='text-[#333333] text-sm md:text-base'>{testimonials[currentIndex].role}</p>
                     </div>
                 </div>
 
-                <div className='relative w-80 h-80 rounded-full overflow-hidden flex-shrink-0'>
+                <div className='relative w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 rounded-full overflow-hidden flex-shrink-0 order-1 md:order-2'>
                     <Image 
                         src={testimonials[currentIndex].image}
                         alt={testimonials[currentIndex].name} 
@@ -68,8 +68,8 @@ export default function Testimonials() {
                 </div>
             </div>
         </div>
-        <div className='flex justify-end'>
-            <Image src="/images/CloseQuote.png" alt="Close Quote" width={40} height={40} />
+        <div className='flex justify-end mt-4'>
+            <Image src="/images/CloseQuote.png" alt="Close Quote" width={30} height={30} className='md:w-[40px] md:h-[40px]' />
         </div>
 
         <div className='flex justify-center gap-3 mt-6'>
