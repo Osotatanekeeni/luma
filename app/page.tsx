@@ -2,6 +2,7 @@ import Image from "next/image";
 import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
+import HowItWorks from "./sections/HowItWorks";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <div className="z-20"><Navbar /></div>
       <Hero />
       <About />
+      <HowItWorks />
     </div>
   );
 }
