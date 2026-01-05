@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
 import HowItWorks from "./sections/HowItWorks";
+import Features from "./sections/Features";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <About />
       <HowItWorks />
+      <Features />
     </div>
   );
 }
