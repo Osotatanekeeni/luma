@@ -5,6 +5,7 @@ import About from "./sections/About";
 import HowItWorks from "./sections/HowItWorks";
 import Features from "./sections/Features";
 import Testimonials from "./sections/Testimonials";
+import Footer from "./sections/Footer";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <HowItWorks />
       <Features />
       <Testimonials />
+      <Footer />
     </div>
   );
 }
