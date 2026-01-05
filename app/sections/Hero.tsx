@@ -44,7 +44,7 @@ export default function Hero() {
         </div>
 
         {/* Image on the right */}
-        <div className="hidden md:block relative md:w-[60%] md:h-screen md:mt-[-15%]">
+        <div className="hidden md:block relative md:w-[100%] md:h-screen md:mt-[-15%]">
             <Image 
                 src="/images/HeroImage.png" 
                 alt="Hero Image" 
