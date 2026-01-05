@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function Navbar() {
   return (
-    <div className="font-[family-name:var(--font-manrope)] flex justify-between items-center py-10 px-20">
+    <div className="font-[family-name:var(--font-manrope)] flex justify-between items-center py-10 px-40 z-50 relative">
         {/* Logo section */}
         <div className='flex items-center gap-2 '>
             <Image src="/images/Logo.png" alt="Logo" width={1440} height={1440} className='w-[24px] h-[24px]' />
